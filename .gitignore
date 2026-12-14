@@ -1,0 +1,15 @@
+bin/
+obj/
+node_modules/
+dist/
+dist-ssr/
+.vs/
+*.user
+*.suo
+*.bak
+.env
+.env.*
+!.env.example
+~$*
+/Adatallomanyok/
+*.log

@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.37530.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "transform", "transform\transform.dtproj", "{4DDE5C1C-F6FD-4138-864B-07B6983BEB09}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DDE5C1C-F6FD-4138-864B-07B6983BEB09}.Development|Default.ActiveCfg = Development
+		{4DDE5C1C-F6FD-4138-864B-07B6983BEB09}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BE032555-6F7D-43D4-A9BB-4617EBF3EC3E}
+	EndGlobalSection
+EndGlobal

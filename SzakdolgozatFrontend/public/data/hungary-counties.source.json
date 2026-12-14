@@ -1,0 +1,8 @@
+{
+    "source":  "Eurostat / GISCO",
+    "year":  2024,
+    "note":  "Hungarian NUTS 3 regions, EPSG:4326; filtered from the European file without changing geometry.",
+    "attribution":  "© EuroGeographics for the administrative boundaries",
+    "licenseUrl":  "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units",
+    "url":  "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_03M_2024_4326_LEVL_3.geojson"
+}

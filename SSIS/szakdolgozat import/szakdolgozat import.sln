@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.37530.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "szakdolgozat import", "szakdolgozat import\szakdolgozat import.dtproj", "{F7620E9A-048A-406A-B9AA-A7EFB2D0322F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7620E9A-048A-406A-B9AA-A7EFB2D0322F}.Development|Default.ActiveCfg = Development
+		{F7620E9A-048A-406A-B9AA-A7EFB2D0322F}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D35585CE-7176-4AB0-AFD6-AD7599628F8C}
+	EndGlobalSection
+EndGlobal

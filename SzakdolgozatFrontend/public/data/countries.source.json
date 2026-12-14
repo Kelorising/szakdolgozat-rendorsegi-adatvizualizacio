@@ -1,0 +1,8 @@
+{
+  "source": "Eurostat / GISCO",
+  "year": 2024,
+  "note": "World country boundaries, 1:10 million, EPSG:4326; original geometry and properties preserved. Used only as a non-interactive geographic background.",
+  "attribution": "© EuroGeographics for the administrative boundaries",
+  "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units/countries",
+  "url": "https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_10M_2024_4326.geojson"
+}
